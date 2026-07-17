@@ -1,0 +1,26 @@
+DOOM Shareware 1.9 notice
+
+This site includes the unmodified installer files from id Software's DOOM
+Shareware 1.9 distribution. The archive identifies itself as:
+
+  DOOM
+  Version 1.9
+  Created by id Software
+  Copyright (C) 1993-1995
+  SHAREWARE VERSION
+  PLEASE DISTRIBUTE!!!
+
+Source archive:
+https://ftp.gwdg.de/pub/misc/ftp.idsoftware.com/idstuff/doom/doom19s.zip
+
+Source archive SHA-256:
+cacf0142b31ca1af00796b4a0339e07992ac5f21bc3f81e7532fe1b5e1b486e6
+
+The installed DOOM1.WAD is the Shareware v1.9 IWAD. Expected hashes:
+MD5: f0cefca49926d00903cf57551d901abe
+SHA-1: 5b2e249b9c5133ec987b3ea77596381dc0d6bc1d
+
+DOOM and its game data are copyright id Software and their respective rights
+holders. The js-dos emulator is distributed under GPL-2.0.
+https://github.com/caiiiycuk/js-dos
+

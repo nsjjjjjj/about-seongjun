@@ -1,0 +1,25 @@
+{
+  "name": "noseongjun-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "web:build": "vite build",
+    "build": "vite build",
+    "deploy": "firebase deploy --only firestore,hosting"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.0",
+    "@vitejs/plugin-react": "^6.0.3",
+    "vite": "^8.1.1"
+  },
+  "dependencies": {
+    "firebase": "^12.16.0",
+    "js-dos": "^8.4.1",
+    "lucide-react": "^1.24.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}

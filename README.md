@@ -22,5 +22,4 @@ npm run build
 
 ## 링크
 
-- Website: https://ssalmuk-e3a30-e3530.web.app
 - GitHub: https://github.com/nsjjjjjj
